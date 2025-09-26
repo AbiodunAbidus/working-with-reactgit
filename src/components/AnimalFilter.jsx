@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 
 const animals = [
     { id: 1, name: 'Cat', type: 'Mammal' },
-    { id: 2, name: 'Dog', type: 'Bird' },
-    { id: 3, name: 'Elephant', type: 'Fish' },
+    { id: 2, name: 'Dog', type: 'Mammal' },
+    { id: 3, name: 'Elephant', type: 'Mammal' },
     { id: 4, name: 'Cow', type: 'Mammal' },
     { id: 5, name: 'Eagle', type: 'Bird' },
 ];
